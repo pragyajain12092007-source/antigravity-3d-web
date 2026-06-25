@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Antigravity Experience</title>
+  <meta name="description"
+    content="Full experience with ground lift‑off, antigravity float, and final orbit cinematic ending." />
+  <!-- Google Fonts: Inter and Poppins -->
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&family=Poppins:wght@400;600;800&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+  <!-- tsParticles CDN -->
+  <style>
+    .floating-orb-container {
+      display: block !important;
+      width: 100%;
+      height: 120px;
+      margin: 20px auto;
+      position: relative;
+    }
+
+    .floating-orb {
+      width: 80px !important;
+      height: 80px !important;
+      background: radial-gradient(circle at 30% 30%, #00ffff, #9900ff) !important;
+      border-radius: 50% !important;
+      margin: 0 auto;
+      box-shadow: 0 0 30px #00ffff;
+    }
+  </style>
+  <script src="https://cdn.jsdelivr.net/npm/tsparticles@2.12.0/tsparticles.bundle.min.js"></script>
+</head>
+
+<body>
+  <!-- Particle Canvas -->
+  <div id="particles-js" class="particles-container"></div>
+
+  <!-- Phase 1 – Ground → Lift‑off -->
+  <section class="hero">
+    <h1 class="glow-text">Ground → Lift‑off</h1>
+    <p class="glow-sub">The journey begins...</p>
+    <div class="scroll-indicator">
+      <div class="arrow"></div>
+      <div class="progress"></div>
+    </div>
+  </section>
+
+  <section class="float-section">
+    <div class="card">
+      <div class="floating-orb-container">
+        <div class="floating-orb"></div>
+      </div>
+      <h2 class="card-title">Floating in Antigravity</h2>
+      <p class="card-description">Experience the full antigravity state with a 3-D tilt effect.</p>
+      <button class="magnetic-button">Explore Features</button>
+    </div>
+  </section>
+
+  <!-- Phase 3 – Orbit → Cinematic End -->
+  <section class="orbit-section">
+    <div class="stats">
+      <div class="stat-item"><span class="stat-number">99%</span><span class="stat-label">Gravity Defied</span></div>
+      <div class="stat-item"><span class="stat-number">120K</span><span class="stat-label">Users Engaged</span></div>
+      <div class="stat-item"><span class="stat-number">4.8/5</span><span class="stat-label">Avg Rating</span></div>
+    </div>
+    <div class="testimonial-slider">
+      <div class="slide active">
+        <p>“Amazing experience, felt like true weightlessness!” – Alex</p>
+      </div>
+      <div class="slide">
+        <p>“The visuals are stunning, love the aurora effect.” – Sam</p>
+      </div>
+      <div class="slide">
+        <p>“Can't wait to explore more collections.” – Maya</p>
+      </div>
+    </div>
+    <div class="cta">
+      <a href="products.html" class="cta-button">Explore Collection</a>
+    </div>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
